@@ -1,46 +1,112 @@
-📸 Smart Attendance System (Streamlit Web App)
-An AI-powered attendance tracking system that features a modern web dashboard built with Streamlit. This application uses real-time face recognition to automate the process of logging attendance, making it ideal for classrooms or offices.
+# 📸 Smart Attendance System
 
-✨ Key Features
-Web Dashboard: Clean, browser-based UI for monitoring attendance.
+An AI-powered attendance system that uses **Face Recognition** to automatically mark attendance in real time through a simple **Streamlit** web app.
 
-Live Recognition: Side-by-side view of the camera feed and identified individuals.
+---
 
-Dynamic Database: Automatic detection of new users added to the dataset folder.
+## 🚀 Features
 
-Efficiency: Uses optimized facial embeddings for near-instant recognition.
+* Real-time face recognition
+* Automatic attendance marking
+* Webcam support
+* CSV attendance storage
+* Easy user registration
+* Simple and clean UI
 
-📁 Repository Overview
-app.py: The Streamlit application that handles the UI and camera logic.
+---
 
-encode_faces.py: Processes your images into a numerical format the AI understands.
+## 🛠️ Technologies Used
 
-requirements.txt: Contains all necessary libraries including streamlit, opencv-python, and face-recognition.
+* Python
+* Streamlit
+* OpenCV
+* Face Recognition
+* Pandas
 
-⚙️ Setup & Installation
-Clone the Repository
+---
 
-Bash
-git clone https://github.com/poorna230/smartattendance.git
-cd smartattendance
-Install the Environment
+## 📂 Project Structure
 
-Bash
+```bash
+Smart-Attendance-System/
+│
+├── app.py
+├── encode_faces.py
+├── requirements.txt
+├── attendance.csv
+├── dataset/
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/your-username/smart-attendance-system.git
+cd smart-attendance-system
+```
+
+### 2. Install Dependencies
+
+```bash
 pip install -r requirements.txt
-Process Your Images
-Ensure your photos are in the dataset/ folder, then run:
+```
 
-Bash
+---
+
+## 📸 Add Dataset
+
+Add images of users inside the `dataset/` folder.
+
+Example:
+
+```bash
+dataset/
+├── Poorna/
+│   ├── img1.jpg
+│   └── img2.jpg
+```
+
+---
+
+## 🧠 Train the Model
+
+```bash
 python encode_faces.py
-Launch the Streamlit App
+```
 
-Bash
+---
+
+## ▶️ Run the Application
+
+```bash
 streamlit run app.py
-🛠️ Built With
-Python 3.11+
+```
 
-Streamlit - Framework for the web interface.
+---
 
-Dlib/Face-Recognition - For deep learning-based facial identification.
+## 📝 Attendance Output
 
-OpenCV - For image manipulation and video capture.
+Attendance is automatically saved in:
+
+```bash
+attendance.csv
+```
+
+---
+
+## 🌟 Future Improvements
+
+* Database integration
+* Admin dashboard
+* Cloud deployment
+* Mobile support
+
+---
+
+## 👨‍💻 Author
+
+**Poorna Chandra Rao**
